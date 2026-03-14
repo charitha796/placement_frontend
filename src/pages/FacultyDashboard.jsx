@@ -11,7 +11,7 @@ const FacultyDashboard = () => {
     const [stats, setStats] = useState({ totalStudents: 0, totalOffers: 0 });
     const [notesStudent, setNotesStudent] = useState(null);
     const [selectedIds, setSelectedIds] = useState(new Set());
-    const [bulkStatus, setBulkStatus] = useState('APPLIED');
+    const [bulkStatus] = useState('APPLIED');
     const [bulkSaving, setBulkSaving] = useState(false);
     const [statusFilter, setStatusFilter] = useState('');
     
