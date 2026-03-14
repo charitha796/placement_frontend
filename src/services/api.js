@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-    baseURL: 'http://localhost:8081/api',
+    baseURL: 'https://placement-backend-rb3e.onrender.com/api',
     headers: {
         'Content-Type': 'application/json'
     }
